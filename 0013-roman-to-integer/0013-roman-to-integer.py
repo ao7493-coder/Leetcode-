@@ -9,15 +9,11 @@ class Solution:
             'D': 500,
             'M': 1000
         }
-
-        total = 0
-
+        total = 0 
         for i in range(len(s)):
             v = val[s[i]]
-
-            if i + 1 < len(s) and v < val[s[i + 1]]:
-                total -= v
+            if i+1 < len(s) and v < val[s[i+1]]:
+                total -=v
             else:
                 total += v
-
         return total
